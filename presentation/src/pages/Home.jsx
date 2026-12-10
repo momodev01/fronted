@@ -1,7 +1,7 @@
 import { Fragment, useRef } from "react";
 import fond from "./fond.png";
 
-const TITLE = "Présentation React";
+const TITLE = "Ma présentation React";
 
 const Home = () => {
     const titleRef = useRef(null);
@@ -29,13 +29,13 @@ const Home = () => {
         <div
             className="relative isolate flex justify-center items-center bg-cover bg-center bg-no-repeat w-full h-screen"
             style={{ backgroundImage: `url(${fond})` }}
+            onPointerMove={(e) => set(e.clientX, e.clientY, getRadius())}
+            onPointerLeave={reset}
         >
             <h1
                 ref={titleRef}
                 aria-label={TITLE}
-                onPointerMove={(e) => set(e.clientX, e.clientY, getRadius())}
-                onPointerLeave={reset}
-                className="relative z-10 text-blue-600 font-extrabold uppercase text-[7rem] md:text-[10rem] leading-none tracking-tight p-8 select-none"
+                className="relative z-10 text-white font-extrabold uppercase text-[7rem] md:text-[10rem] leading-none tracking-tight p-8 select-none"
                 style={{ fontFamily: "'Roboto Flex', system-ui, sans-serif" }}
             >
                 {TITLE.split(" ").map((word, wi, words) => (
