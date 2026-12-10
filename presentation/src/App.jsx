@@ -1,4 +1,4 @@
-import Home from './pages/home'
+import Home from './pages/Home.jsx'
 
 const App = () => {
   return (
