@@ -1,0 +1,27 @@
+ <h1
+                ref={titleRef}
+                aria-label={TITLE}
+                onPointerMove={(e) => set(e.clientX, e.clientY, getRadius())}
+                onPointerLeave={reset}
+                className="text-white font-extrabold uppercase text-[8rem] md:text-[12rem] leading-none tracking-tight p-8 select-none"
+                style={{ fontFamily: "'Roboto Flex', system-ui, sans-serif" }}
+            >
+                {TITLE.split(" ").map((word, wi, words) => (
+                    <Fragment key={wi}>
+                        <span className="inline-block whitespace-nowrap">
+                            {[...word].map((c, i) => (
+                                <span
+                                    key={i}
+                                    data-letter
+                                    aria-hidden="true"
+                                    className="inline-block"
+                                    style={{ fontVariationSettings: '"wght" 200, "wdth" 50' }}
+                                >
+                                    {c}
+                                </span>
+                            ))}
+                        </span>
+                        {wi < words.length - 1 && " "}
+                    </Fragment>
+                ))}
+            </h1>
