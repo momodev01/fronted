@@ -66,7 +66,7 @@ const Home = () => {
             <h1
                 ref={titleRef}
                 aria-label={TITLE}
-                className="relative z-10 text-white font-extrabold uppercase text-[7rem] md:text-[10rem] leading-none tracking-tight p-8 select-none"
+                className="relative z-10 text-white font-extrabold uppercase text-[3rem] md:text-[5rem] leading-none tracking-tight p-8 select-none"
                 style={{ fontFamily: "'Roboto Flex', system-ui, sans-serif" }}
             >
                 {/* Chaque mot reste regroupé pour éviter une coupure au milieu du mot. */}
